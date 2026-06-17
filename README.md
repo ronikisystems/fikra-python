@@ -9,6 +9,14 @@ Python quickstart and examples for [Fikra API](https://fikraapi.co.ke) - the Ope
 
 ---
 
+## ⚡ Don't want to write code? (5-Minute Deploy)
+
+If you just need an AI chatbot for your business and don't want to host the code yourself, **you do not need this repository.**
+
+Through our partnership with **Lacesse Pages**, you can instantly deploy a fully-hosted, custom AI agent in under 5 minutes directly from the Fikra Dashboard.
+
+👉 [**Deploy a Hosted Bot on Fikra API**](https://fikraapi.co.ke/dashboard)
+
 - [Fikra Examples](https://github.com/ronikisystems/fikra-examples) : Example use cases using Fikra API
 
 Fikra API gives developers across East Africa and beyond access to powerful AI inference without the usual barriers - no Stripe account required, no $20 minimums, no VPN. Pay with M-Pesa and local payment apps. Start from KES 130. Get 2 million tokens per dollar.
@@ -113,7 +121,6 @@ All OpenAI SDK features work as expected: streaming, system prompts, temperature
 - **Product Hunt:** [producthunt.com/posts/fikra-api](https://www.producthunt.com/posts/fikra-api)
 - **Builder:** [James Miano on LinkedIn](https://linkedin.com/in/jamesmiano)
 - **Built by:** [Roniki Systems](https://linkedin.com/company/roniki-systems-ltd) · Nairobi, Kenya
-- **Indie Hackers:** [indieHackers.com/r/fikra-api](https://www.indiehackers.com)
 
 ---
 
